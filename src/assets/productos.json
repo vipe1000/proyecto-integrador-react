@@ -1,0 +1,68 @@
+[
+    {
+        "id": "1",
+        "nombre": "Zapatillas Forum Mid",
+        "precio": "149999",
+        "stock": "10",
+        "marca": "Adidas",
+        "categoria": "hombre",
+        "detalles": "Ya sea para un día informal o para una noche en el centro de la ciudad, estas zapatillas adidas son un clásico con un toque moderno. La mezcla de pieles de plena flor y cuero sintético combina detalles clásicos con una silueta elegante, proporcionándote un aspecto callejero tan atemporal como las propias zapatillas.",
+        "foto": "https://assets.adidas.com/images/h_840,f_auto,q_auto,fl_lossy,c_fill,g_auto/58f6ab94effd4e6da34c0b52dbb8303c_9366/Zapatillas_Forum_Mid_Blanco_IG3754.jpg",
+        "envio": true
+    },
+    {
+        "id": "2",
+        "nombre": "Zapatillas Superstar ADV",
+        "precio": "179999",
+        "stock": "8",
+        "marca": "Adidas",
+        "categoria": "hombre",
+        "detalles": "Ningún calzado tiene más influencia que las adidas Superstar y las Superstar ADV son una actualización de un ícono para el skateboarding. Estas zapatillas mantienen el espíritu del modelo original y lo reimaginan con pespuntes que confieren una mayor resistencia al desgaste, una lengüeta de una sola pieza que garantiza un ajuste perfecto y una suela de caucho flexible que proporciona un excelente agarre y control sobre la tabla.",
+        "foto": "https://assets.adidas.com/images/h_840,f_auto,q_auto,fl_lossy,c_fill,g_auto/439eaab892ba42ee8839ae02002d60f2_9366/Zapatillas_Superstar_ADV_Negro_GW6931.jpg",
+        "envio": true
+    },
+    {
+        "id": "3",
+        "nombre": "Zapatillas Samba OG",
+        "precio": "209999",
+        "stock": "7",
+        "marca": "Adidas",
+        "categoria": "mujer",
+        "detalles": "Informales, confiadas y cómodas, estas zapatillas adidas Samba OG son una elección fácil para cualquier ocasión. Su exterior de piel suave con estampado de piel de serpiente y su silueta icónica son toda una declaración de intenciones. Las 3 Tiras dentadas y la puntera reforzada son detalles clave que se mantienen fieles al diseño original, manteniendo vivo el legado.",
+        "foto": "https://assets.adidas.com/images/h_840,f_auto,q_auto,fl_lossy,c_fill,g_auto/9319af806cd34200aed4e7dcb416fc4b_9366/Zapatillas_Samba_OG_Negro_JQ3532.jpg",
+        "envio": false
+    },
+    {
+        "id": "4",
+        "nombre": "Zapatillas Adios Pro 4 Adizero",
+        "precio": "349999",
+        "stock": "8",
+        "marca": "Adidas",
+        "categoria": "mujer",
+        "detalles": "La línea Adizero Adios Pro ha demostrado ser el calzado más ganador del mundo y es la máxima expresión de las zapatillas Adizero Racing. Las Adios Pro 4 están diseñadas para corredores rápidos que quieren experimentar más velocidad, con características mejoradas creadas para optimizar la eficiencia al correr. Nuestras varillas ENERGYRODS 2.0 de carbono brindan una transición fluida del talón a la punta para pasos ágiles y eficientes. En la mediasuela, un nuevo punto de balance ofrece una mejor economía al correr. Una capa doble de nuestra mejor tecnología ultraliviana LIGHTSTRIKE PRO garantiza amortiguación en cada paso y te ayudá a mantener la energía a largo plazo. Cuentan con una suela construida con caucho Continental™ para una transición antideslizante durante el despegue, así como tecnología LIGHTTRAXION, diseñada para reducir el peso sin sacrificar el agarre.",
+        "foto": "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/716b65575c4c45adad48e545e45c27f8_9366/Zapatillas_Adios_Pro_4_Adizero_Blanco_JR1247_HM1.jpg",
+        "envio": true
+    },
+    {
+        "id": "5",
+        "nombre": "Zapatillas VL Court 3.0 Skateboarding Niños",
+        "precio": "79999",
+        "stock": "8",
+        "marca": "Adidas",
+        "categoria": "ninos",
+        "detalles": "Clásicas y deportivas, estas zapatillas inspiradas en la estética del skate son perfectas para los niños más activos. La parte superior de piel y la puntera de gamuza suave ofrecen mayor resistencia al desgaste y estilo. Cuentan con una suela de caucho que les proporciona una excelente tracción en todo tipo de superficies. Los cordones elásticos las hace fáciles de poner y quitar y la tira de cierre por contacto garantiza un ajuste seguro.",
+        "foto": "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/2ab4f312f44f4b44a15e4552105d0b4d_9366/Zapatillas_VL_Court_3.0_Skateboarding_Ninos_Negro_ID9154_01_standard.jpg",
+        "envio": true
+    },
+    {
+        "id": "6",
+        "nombre": "Zapatillas adidas Originals Superstar II cordones elásticos Niños",
+        "precio": "89999",
+        "stock": "8",
+        "marca": "Adidas",
+        "categoria": "ninos",
+        "detalles": "Las zapatillas adidas Superstar, que dominaron las calles en los 90 y los 2000, están de vuelta con su forma y detalles clásicos, pero ahora en tamaño mini para los piecitos más chicos. Las icónicas zapatillas con puntera de caucho vuelven para acompañar a una nueva generación, listas para que vivan sus propias historias con este clásico pensado para explorar el mundo. Las zapatillas para bebés tienen cordones elásticos y acolchado extra, asegurando que la facilidad y la comodidad sean la prioridad para que puedan jugar libremente.",
+        "foto": "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/4bfc924b1fd347a4b758e1854959c232_9366/Zapatillas_adidas_Originals_Superstar_II_cordones_elasticos_Ninos_Negro_JR9415_01_00_standard.jpg",
+        "envio": false
+    }
+]
