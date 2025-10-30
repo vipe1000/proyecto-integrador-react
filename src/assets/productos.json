@@ -1,6 +1,6 @@
 [
     {
-        "id": "1",
+        "id": 1,
         "nombre": "Zapatillas Forum Mid",
         "precio": "149999",
         "stock": "10",
@@ -11,7 +11,7 @@
         "envio": true
     },
     {
-        "id": "2",
+        "id": 2,
         "nombre": "Zapatillas Superstar ADV",
         "precio": "179999",
         "stock": "8",
@@ -22,7 +22,7 @@
         "envio": true
     },
     {
-        "id": "3",
+        "id": 3,
         "nombre": "Zapatillas Samba OG",
         "precio": "209999",
         "stock": "7",
@@ -33,7 +33,7 @@
         "envio": false
     },
     {
-        "id": "4",
+        "id": 4,
         "nombre": "Zapatillas Adios Pro 4 Adizero",
         "precio": "349999",
         "stock": "8",
@@ -44,7 +44,7 @@
         "envio": true
     },
     {
-        "id": "5",
+        "id": 5,
         "nombre": "Zapatillas VL Court 3.0 Skateboarding Niños",
         "precio": "79999",
         "stock": "8",
@@ -55,7 +55,7 @@
         "envio": true
     },
     {
-        "id": "6",
+        "id": 6,
         "nombre": "Zapatillas adidas Originals Superstar II cordones elásticos Niños",
         "precio": "89999",
         "stock": "8",

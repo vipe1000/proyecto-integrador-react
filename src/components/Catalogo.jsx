@@ -1,7 +1,19 @@
-import productos from "../assets/productos.json"
+import { useContext, useEffect, useState } from "react"
 import Card from "./Card"
+import { useParams } from "react-router-dom";
+import { APIContext } from "./context/APIContext";
 
 const Catalogo  = () => {
+    const {productos} = useContext(APIContext);
+    const [items,setItems]= useState(productos);
+    const {id} = useParams()
+
+    useEffect(() => {
+        setItems(id ? productos.filter(item => item.categoria == id) : productos)
+    }, [id])
+
+
+
     if (!productos ||productos.length == 0){
             
             <div className="container my-5">
