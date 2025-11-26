@@ -43,13 +43,13 @@ const APIContextProvider = ({children}) =>{
 
         }
 
-     const EliminarProductoCatalogo = (id) => {
+     const eliminarProductoCatalogo = (id) => {
         const productosActualizados = productos.filter(item => item.id !== id);
         setProductos([...productosActualizados]);
          console.log("se elimino el Producto id " + id)
     }
 
-    return <APIContext.Provider value={{productos, carrito ,agregarProductoCatalogo,editarProductoCatalogo,EliminarProductoCatalogo}}>
+    return <APIContext.Provider value={{productos, carrito ,agregarProductoCatalogo,editarProductoCatalogo,eliminarProductoCatalogo}}>
         {children}
     </APIContext.Provider>
 }

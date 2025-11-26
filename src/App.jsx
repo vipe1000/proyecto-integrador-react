@@ -4,7 +4,7 @@ import CarritoDeCompras from "./components/CarritoDeCompras"
 import Alta from "./components/Alta"
 import { BrowserRouter, Route, Routes } from "react-router-dom"
 import APIContextProvider from "./components/context/APIContext"
-
+  
 function App() {
 
   return (
